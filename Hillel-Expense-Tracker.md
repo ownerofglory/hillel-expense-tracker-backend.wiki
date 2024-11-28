@@ -1,2 +1,1 @@
-# Hillel Expense Tracker
-Hillel Java Pro demo project
+## Hillel Java Pro demo project
