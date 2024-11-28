@@ -30,3 +30,22 @@
 ### Expense Categorization and Search
 - **Search & Filter**: Allow users to filter expenses by date, category, or amount.
 - **Expense Edit/Delete**: Users can update or delete entries if they make a mistake or want to change an expense record.
+
+### AI powered search
+1. **Expense Categorization and Smart Tagging**
+   - Automatically suggest categories for expenses based on descriptions.
+
+2. **Budget Planning Assistance**
+   - Provide personalized recommendations based on spending patterns.
+
+3. **Spending Analysis and Insights**
+   - Generate summaries and insights into spending habits.
+
+4. **Natural Language Queries**
+   - Enable users to ask questions like “What’s my biggest expense this month?”
+
+5. **Personalized Financial Advice**
+   - Suggest tips to optimize savings or achieve financial goals.
+
+6. **Receipt Scanning and Expense Extraction**
+   - Integrate OCR to extract data from scanned receipts.
